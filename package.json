@@ -1,0 +1,20 @@
+{
+  "name": "@moonlight/sla-guard",
+  "version": "0.1.0",
+  "description": "Cryptographically verifiable SLA telemetry, proxying, and compute-wager bonding for APIs and agent services",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "sla",
+    "compute-wager",
+    "ed25519",
+    "agent-net",
+    "gateway",
+    "reliability"
+  ],
+  "author": "Kai <kai@moonlightlabs.local>",
+  "license": "MIT"
+}
